@@ -9,12 +9,15 @@
 ## What it does
 
 - Blocks ads, trackers, malware, phishing and scam sites for every device (HaGeZi and StevenBlack lists, updated daily)
+- Live connection speed and a built-in speed test, with history, scheduled tests and a warning when your line slows down
 - Per-device parental controls: adult filter, safe search, bedtime, block a device
 - WireGuard home VPN with QR codes for phones, or a privacy VPN config (e.g. Proton) for the PC
 - Per-program firewall (Linux and Windows), off by default
 - Router setup: sets the DNS on Huawei HiLink 4G routers for you (tested on a B525); ASUS and OpenWrt supported but not yet tested on real hardware; guides for other makes
 - "Restore my internet" undoes every change it made
-- Private by design: it all runs on your own equipment, and browsing logs can be turned off
+- Opens in its own window (`olnetshield gui`), from the Programs menu or the desktop icon
+- The phone and TV app updates itself from your PC, and the dashboard password is asked once
+- Private by design: it all runs on your own equipment, and browsing logs can be turned off ([privacy policy](PRIVACY.md))
 
 ## Free and Pro
 
@@ -32,21 +35,21 @@ Every install gets a **30-day Pro trial**, no card needed. Early users get **50%
 
 **[Buy Pro](https://buy.polar.sh/polar_cl_UfBUbmAFqDQWT7xCilCf8yhmHLvGQW8eLf8Eo26oZQs)**. Each key works on one device (the PC or Pi that runs OLNET Shield). To move it, use Remove licence in Settings first.
 
-## Download (version 0.11.0)
+## Download (version 1.0.0)
 
 | Platform | Download | Install |
 |---|---|---|
-| Windows 10/11 | [olnetshield-0.11.0-windows.zip](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield-0.11.0-windows.zip) | Unzip, right-click `install.bat`, **Run as administrator** |
-| Linux (x86-64) and Raspberry Pi (64-bit Pi OS) | [olnetshield-0.11.0-linux.tar.gz](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield-0.11.0-linux.tar.gz) | `tar xzf olnetshield-0.11.0-linux.tar.gz && cd olnetshield-0.11.0-linux && sudo sh install.sh` |
-| Android / Fire TV app | [OLNET-Shield-0.1.4.apk](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/OLNET-Shield-0.1.4.apk) | Allow installs from unknown sources, then open the APK. For a Fire TV, use **Find TVs** in the dashboard to install it for you. |
+| Windows 10/11 | [olnetshield-1.0.0-windows.zip](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield-1.0.0-windows.zip) | Unzip, right-click `install.bat`, **Run as administrator** |
+| Linux (x86-64) and Raspberry Pi (64-bit Pi OS) | [olnetshield-1.0.0-linux.tar.gz](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield-1.0.0-linux.tar.gz) | `tar xzf olnetshield-1.0.0-linux.tar.gz && cd olnetshield-1.0.0-linux && sudo sh install.sh` |
+| Android / Fire TV app | [OLNET-Shield-1.0.0.apk](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/OLNET-Shield-1.0.0.apk) | Allow installs from unknown sources, then open the APK. For a Fire TV, use **Find TVs** in the dashboard to install it for you. |
 
 Then open **http://localhost:4380** on that computer. The setup wizard walks you through the rest. To manage it from your phone, turn on Settings > Remote access.
 
 SHA-256 checksums:
 ```
-dadfbb5f4cb283566550f5a973c9e548a82ed1fe62e68e23686503fe11079995  olnetshield-0.11.0-windows.zip
-846a906ca8f848bab29bfd1ce48ce092ae6360b057975400088481ca99c8317d  olnetshield-0.11.0-linux.tar.gz
-df88bd5b32a8388e2157ccce49ba0525aba76c652a50cc9b7c055998bbf613ce  OLNET-Shield-0.1.4.apk
+9be60fa7060091d5291174f8e72d8d2d322ee4bacc72226b3f5ba19b33e29871  olnetshield-1.0.0-windows.zip
+d49a73f1187c83e6e85de4f9635571f2f903268ab9d62615f79382f2e2c1620b  olnetshield-1.0.0-linux.tar.gz
+c151ffd721dd4d5c2f890b97bbabd82b7d2516a90df8ebb52ecbcd7dd2a34d60  OLNET-Shield-1.0.0.apk
 ```
 
 ## Screenshots
@@ -59,4 +62,4 @@ df88bd5b32a8388e2157ccce49ba0525aba76c652a50cc9b7c055998bbf613ce  OLNET-Shield-0
 
 Please open an [issue](../../issues) for bugs or ideas, especially if you have a router make that isn't tested yet.
 
-Made by [OLNET](https://olnet.co.uk). Support: info@olnet.co.uk. The source code is not public. Beta software, provided without warranty.
+Made by [OLNET](https://olnet.co.uk). Support: info@olnet.co.uk. [Privacy policy](PRIVACY.md). The source code is not public. Beta software, provided without warranty.
