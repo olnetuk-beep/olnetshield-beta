@@ -32,18 +32,22 @@ Every install gets a **30-day Pro trial**, no card needed. Early users get **50%
 
 **[Buy Pro](https://buy.polar.sh/polar_cl_UfBUbmAFqDQWT7xCilCf8yhmHLvGQW8eLf8Eo26oZQs)**. Each key works on one device (the PC or Pi that runs OLNET Shield). To move it, use Remove licence in Settings first.
 
-## Download
+## Download (version 0.11.0)
 
-Get the latest files from **[Releases](../../releases/latest)**.
-
-| Platform | File | Install |
+| Platform | Download | Install |
 |---|---|---|
-| Windows 10/11 | `olnetshield-<version>-windows.zip` | Unzip, right-click `install.bat`, **Run as administrator** |
-| Linux (x86-64) | `olnetshield-<version>-linux.tar.gz` | `tar xzf olnetshield-*-linux.tar.gz && cd olnetshield-*-linux && sudo sh install.sh` |
-| Raspberry Pi (64-bit Pi OS) | same Linux file (includes arm64) | same as Linux |
-| Android / Fire TV companion | `OLNET-Shield-<version>.apk` | Allow installs from unknown sources, then open the APK |
+| Windows 10/11 | [olnetshield-0.11.0-windows.zip](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield-0.11.0-windows.zip) | Unzip, right-click `install.bat`, **Run as administrator** |
+| Linux (x86-64) and Raspberry Pi (64-bit Pi OS) | [olnetshield-0.11.0-linux.tar.gz](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield-0.11.0-linux.tar.gz) | `tar xzf olnetshield-0.11.0-linux.tar.gz && cd olnetshield-0.11.0-linux && sudo sh install.sh` |
+| Android / Fire TV app | [OLNET-Shield-0.1.4.apk](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/OLNET-Shield-0.1.4.apk) | Allow installs from unknown sources, then open the APK. For a Fire TV, use **Find TVs** in the dashboard to install it for you. |
 
 Then open **http://localhost:4380** on that computer. The setup wizard walks you through the rest. To manage it from your phone, turn on Settings > Remote access.
+
+SHA-256 checksums:
+```
+dadfbb5f4cb283566550f5a973c9e548a82ed1fe62e68e23686503fe11079995  olnetshield-0.11.0-windows.zip
+846a906ca8f848bab29bfd1ce48ce092ae6360b057975400088481ca99c8317d  olnetshield-0.11.0-linux.tar.gz
+df88bd5b32a8388e2157ccce49ba0525aba76c652a50cc9b7c055998bbf613ce  OLNET-Shield-0.1.4.apk
+```
 
 ## Screenshots
 
@@ -53,6 +57,6 @@ Then open **http://localhost:4380** on that computer. The setup wizard walks you
 
 ## Feedback
 
-Please open an [issue](../../issues) for bugs or ideas, especially if you have a router make that isn't tested yet. Each release lists SHA-256 checksums so you can check your download.
+Please open an [issue](../../issues) for bugs or ideas, especially if you have a router make that isn't tested yet.
 
 Made by [OLNET](https://olnet.co.uk). Support: info@olnet.co.uk. The source code is not public. Beta software, provided without warranty.
