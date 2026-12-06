@@ -40,13 +40,16 @@ Every install gets a **30-day Pro trial**, no card needed. Early users get **50%
 | Platform | Download | Install |
 |---|---|---|
 | Windows 10/11 | [olnetshield-1.0.0-windows.zip](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield-1.0.0-windows.zip) | Unzip, right-click `install.bat`, **Run as administrator** |
-| Linux (x86-64) and Raspberry Pi (64-bit Pi OS) | [olnetshield-1.0.0-linux.tar.gz](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield-1.0.0-linux.tar.gz) | `tar xzf olnetshield-1.0.0-linux.tar.gz && cd olnetshield-1.0.0-linux && sudo sh install.sh` |
+| Debian, Ubuntu, Zorin, Raspberry Pi OS (64-bit) | [olnetshield_1.0.0_amd64.deb](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield_1.0.0_amd64.deb) · [arm64 (Pi)](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield_1.0.0_arm64.deb) | Double-click it, or `sudo apt install ./olnetshield_1.0.0_amd64.deb`. Removing it with `sudo apt remove olnetshield` puts your network back first. |
+| Any other Linux | [olnetshield-1.0.0-linux.tar.gz](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield-1.0.0-linux.tar.gz) | `tar xzf olnetshield-1.0.0-linux.tar.gz && cd olnetshield-1.0.0-linux && sudo sh install.sh` |
 | Android / Fire TV app | [OLNET-Shield-1.0.0.apk](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/OLNET-Shield-1.0.0.apk) | Allow installs from unknown sources, then open the APK. For a Fire TV, use **Find TVs** in the dashboard to install it for you. |
 
 Then open **http://localhost:4380** on that computer. The setup wizard walks you through the rest. To manage it from your phone, turn on Settings > Remote access.
 
 SHA-256 checksums:
 ```
+329a952fead306b1d7ee495db2071a4cc028913ce5ffa47f261c5dea7ace9add  olnetshield_1.0.0_amd64.deb
+121a6dce5fea89730ae2f6bd91b33403b419d0688e36d54f8ebd506efd750af2  olnetshield_1.0.0_arm64.deb
 9be60fa7060091d5291174f8e72d8d2d322ee4bacc72226b3f5ba19b33e29871  olnetshield-1.0.0-windows.zip
 d49a73f1187c83e6e85de4f9635571f2f903268ab9d62615f79382f2e2c1620b  olnetshield-1.0.0-linux.tar.gz
 c151ffd721dd4d5c2f890b97bbabd82b7d2516a90df8ebb52ecbcd7dd2a34d60  OLNET-Shield-1.0.0.apk
