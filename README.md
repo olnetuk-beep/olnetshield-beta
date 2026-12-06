@@ -1,6 +1,6 @@
-# OLNET Shield (beta)
+# OLNET Shield Server (beta)
 
-**Ad blocking, VPN and firewall for your whole home network.** OLNET Shield runs on your own PC or Raspberry Pi and protects every device in the house: phones, TVs, consoles and laptops, with nothing to install on each one.
+**Ad blocking, VPN and firewall for your whole home network.** OLNET Shield Server runs on your own PC or Raspberry Pi and protects every device in the house: phones, TVs, consoles and laptops, with nothing to install on each one.
 
 > ⚠️ **Beta software.** It changes your network settings. If anything goes wrong, use **Settings > Restore my internet** in the dashboard, or run `olnetshield restore` (Linux: with `sudo`; Windows: `restore-my-internet.bat`).
 
@@ -42,7 +42,9 @@ Every install gets a **30-day Pro trial**, no card needed. Early users get **50%
 | Windows 10/11 | [olnetshield-1.0.0-windows.zip](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield-1.0.0-windows.zip) | Unzip, right-click `install.bat`, **Run as administrator** |
 | Debian, Ubuntu, Zorin, Raspberry Pi OS (64-bit) | [olnetshield_1.0.0_amd64.deb](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield_1.0.0_amd64.deb) · [arm64 (Pi)](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield_1.0.0_arm64.deb) | Double-click it, or `sudo apt install ./olnetshield_1.0.0_amd64.deb`. Removing it with `sudo apt remove olnetshield` puts your network back first. |
 | Any other Linux | [olnetshield-1.0.0-linux.tar.gz](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield-1.0.0-linux.tar.gz) | `tar xzf olnetshield-1.0.0-linux.tar.gz && cd olnetshield-1.0.0-linux && sudo sh install.sh` |
-| Android / Fire TV app | [OLNET-Shield-1.0.0.apk](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/OLNET-Shield-1.0.0.apk) | Allow installs from unknown sources, then open the APK. For a Fire TV, use **Find TVs** in the dashboard to install it for you. |
+| OLNET Shield Remote, the Android / Fire TV app | [OLNET-Shield-1.0.0.apk](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/OLNET-Shield-1.0.0.apk) | Allow installs from unknown sources, then open the APK. For a Fire TV, use **Find TVs** in the dashboard to install it for you. |
+
+The PC and Pi downloads are **OLNET Shield Server**, the main program. The APK is **OLNET Shield Remote**, the companion app for your phone or TV.
 
 Then open **http://localhost:4380** on that computer. The setup wizard walks you through the rest. To manage it from your phone, turn on Settings > Remote access.
 
