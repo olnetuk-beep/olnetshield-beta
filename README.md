@@ -16,7 +16,7 @@
 - Router setup: sets the DNS on Huawei HiLink 4G routers for you (tested on a B525); ASUS and OpenWrt supported but not yet tested on real hardware; guides for other makes
 - "Restore my internet" undoes every change it made
 - Opens in its own window (`olnetshield gui`), from the Programs menu or the desktop icon
-- The phone and TV app updates itself from your PC, and the dashboard password is asked once
+- The phone and TV app signs in once with your dashboard password and fetches updates from your PC
 - Private by design: it all runs on your own equipment, and browsing logs can be turned off ([privacy policy](PRIVACY.md))
 
 ## Free and Pro
@@ -35,26 +35,33 @@ Every install gets a **30-day Pro trial**, no card needed. Early users get **50%
 
 **[Buy Pro](https://buy.polar.sh/polar_cl_UfBUbmAFqDQWT7xCilCf8yhmHLvGQW8eLf8Eo26oZQs)**. Each key works on one device (the PC or Pi that runs OLNET Shield). To move it, use Remove licence in Settings first.
 
-## Download (version 1.0.0)
+## Download
 
 | Platform | Download | Install |
 |---|---|---|
-| Windows 10/11 | [olnetshield-1.0.0-windows.zip](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield-1.0.0-windows.zip) | Unzip, right-click `install.bat`, **Run as administrator** |
-| Debian, Ubuntu, Zorin, Raspberry Pi OS (64-bit) | [olnetshield_1.0.0_amd64.deb](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield_1.0.0_amd64.deb) · [arm64 (Pi)](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield_1.0.0_arm64.deb) | Double-click it, or `sudo apt install ./olnetshield_1.0.0_amd64.deb`. Removing it with `sudo apt remove olnetshield` puts your network back first. |
-| Any other Linux | [olnetshield-1.0.0-linux.tar.gz](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/olnetshield-1.0.0-linux.tar.gz) | `tar xzf olnetshield-1.0.0-linux.tar.gz && cd olnetshield-1.0.0-linux && sudo sh install.sh` |
-| OLNET Shield Remote, the Android / Fire TV app | [OLNET-Shield-1.0.0.apk](https://github.com/olnetuk-beep/olnetshield-beta/raw/main/downloads/OLNET-Shield-1.0.0.apk) | Allow installs from unknown sources, then open the APK. For a Fire TV, use **Find TVs** in the dashboard to install it for you. |
+| Windows 10/11 | [Server 1.2.8 for Windows](https://github.com/olnetuk-beep/olnetshield-beta/releases/download/pc-v1.2.8/olnetshield-server-1.2.8-windows.zip) | Unzip, right-click `install.bat`, **Run as administrator** |
+| Debian, Ubuntu, Zorin | [Server 1.2.8 .deb](https://github.com/olnetuk-beep/olnetshield-beta/releases/download/pc-v1.2.8/olnetshield-server_1.2.8_amd64.deb) | Double-click it, or `sudo apt install ./olnetshield-server_1.2.8_amd64.deb` |
+| Raspberry Pi OS (64-bit) | [Server 1.2.8 arm64 .deb](https://github.com/olnetuk-beep/olnetshield-beta/releases/download/pc-v1.2.8/olnetshield-server_1.2.8_arm64.deb) | `sudo apt install ./olnetshield-server_1.2.8_arm64.deb` |
+| Any other Linux | [Server 1.2.8 .tar.gz](https://github.com/olnetuk-beep/olnetshield-beta/releases/download/pc-v1.2.8/olnetshield-server-1.2.8-linux.tar.gz) | `tar xzf olnetshield-server-1.2.8-linux.tar.gz && cd olnetshield-server-1.2.8-linux && sudo sh install.sh` |
+| Android phone as the blocker (64-bit ARM) | [Server 1.10 APK](https://github.com/olnetuk-beep/olnetshield-beta/releases/download/server-v1.10/OLNET-Shield-Server-1.10.apk) | Allow installs from unknown sources, then open the APK |
+| Android phone and Fire TV companion app | [Remote 1.14 APK](https://github.com/olnetuk-beep/olnetshield-beta/releases/download/remote-v1.14/OLNET-Shield-Remote-1.14.apk) | Needs Server 1.2.0 or newer on a PC or Pi. For a Fire TV, use **Find TVs** in the dashboard |
 
-The PC and Pi downloads are **OLNET Shield Server**, the main program. The APK is **OLNET Shield Remote**, the companion app for your phone or TV.
+**On a Fire TV or Android device with UnLinked:** add library code **olnetaps** to get both Android apps.
 
-Then open **http://localhost:4380** on that computer. The setup wizard walks you through the rest. To manage it from your phone, turn on Settings > Remote access.
+**OLNET Shield Server** is the main program. **OLNET Shield Remote** is the companion app for a PC or Pi server; it cannot sign in to an Android Server.
+
+On a PC or Pi, open **http://localhost:4380** after installing. The setup wizard walks you through the rest. To use the Remote app, turn on Settings > Remote access.
+
+The Windows and Raspberry Pi builds of 1.2.8 have not yet been tested on devices.
 
 SHA-256 checksums:
 ```
-329a952fead306b1d7ee495db2071a4cc028913ce5ffa47f261c5dea7ace9add  olnetshield_1.0.0_amd64.deb
-121a6dce5fea89730ae2f6bd91b33403b419d0688e36d54f8ebd506efd750af2  olnetshield_1.0.0_arm64.deb
-9be60fa7060091d5291174f8e72d8d2d322ee4bacc72226b3f5ba19b33e29871  olnetshield-1.0.0-windows.zip
-d49a73f1187c83e6e85de4f9635571f2f903268ab9d62615f79382f2e2c1620b  olnetshield-1.0.0-linux.tar.gz
-c151ffd721dd4d5c2f890b97bbabd82b7d2516a90df8ebb52ecbcd7dd2a34d60  OLNET-Shield-1.0.0.apk
+8c71aa20fc9d6e3b3b1f2328bb068560424a331cd36ee074110afdc5e700edc8  olnetshield-server_1.2.8_amd64.deb
+4860535b04eaf6d040fd5dd7b924755284f94260e6fbc68aa3ded02d0a9266fc  olnetshield-server_1.2.8_arm64.deb
+b3d634cab8576809de08d65c02c564273ed378095a230f19804bc2167097f6f8  olnetshield-server-1.2.8-windows.zip
+388e43368b53040c806be8313497889886a2a33436bdae6c74813d78521d10d4  olnetshield-server-1.2.8-linux.tar.gz
+ad6d2d4e0baf4da36eab1e7bea2dd457c9dcfc159052136aafe4a64fd1fd56f3  OLNET-Shield-Server-1.10.apk
+c231cc83e0b653924f107ed37b1c241f4d2a4145c526a8a1b2c0445a87e13334  OLNET-Shield-Remote-1.14.apk
 ```
 
 ## Screenshots
